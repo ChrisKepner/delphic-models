@@ -1,0 +1,308 @@
+{
+ "format": 1,
+ "files": [
+  {
+   "path": "chat_template.jinja",
+   "size": 7756,
+   "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+  },
+  {
+   "path": "config.json",
+   "size": 3391,
+   "sha256": "45de26c103cc699e651049091ade007166e5d078f4b546aa1859cc1348a37fce"
+  },
+  {
+   "path": "model-00001-of-00002.safetensors",
+   "size": 1890054206,
+   "sha256": "1ffeb3315077e835b51182cc5d027e093d9c02ba8866c52dcfc89368925db05e",
+   "parts": [
+    {
+     "path": "model-00001-of-00002.safetensors.part000",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part001",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part002",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part003",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part004",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part005",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part006",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part007",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part008",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part009",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part010",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part011",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part012",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part013",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part014",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part015",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part016",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part017",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part018",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part019",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part020",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part021",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part022",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part023",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part024",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part025",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part026",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part027",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part028",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part029",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part030",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part031",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part032",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part033",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part034",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part035",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part036",
+     "size": 50331648
+    },
+    {
+     "path": "model-00001-of-00002.safetensors.part037",
+     "size": 27783230
+    }
+   ]
+  },
+  {
+   "path": "model-00002-of-00002.safetensors",
+   "size": 1144245993,
+   "sha256": "4c0e851486de6937991c0f26ed7d3fff7ddef3e9e6405d2b9b5662d0d7bc3286",
+   "parts": [
+    {
+     "path": "model-00002-of-00002.safetensors.part000",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part001",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part002",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part003",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part004",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part005",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part006",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part007",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part008",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part009",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part010",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part011",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part012",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part013",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part014",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part015",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part016",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part017",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part018",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part019",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part020",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part021",
+     "size": 50331648
+    },
+    {
+     "path": "model-00002-of-00002.safetensors.part022",
+     "size": 36949737
+    }
+   ]
+  },
+  {
+   "path": "model.safetensors.index.json",
+   "size": 115363,
+   "sha256": "ecf555cb501d46a76e56f82a9deabf08b2e42e5f92f51c2bf6e453e56b701737"
+  },
+  {
+   "path": "preprocessor_config.json",
+   "size": 390,
+   "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+   "path": "processor_config.json",
+   "size": 991,
+   "sha256": "45fc17c8dd2474af6b493b52483c26c0584b0082d368c480f9fa611e73070040"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 12809321,
+   "sha256": "64267fb0ff932779d9d86768096cdddd05c24e31c23efc5b5a6feb2bd21e04e4"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 1506,
+   "sha256": "44d30b6b485384681a21b3de5073e58439aab66cb650f30f2d3d1073da429af0"
+  },
+  {
+   "path": "video_preprocessor_config.json",
+   "size": 385,
+   "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+   "path": "vocab.json",
+   "size": 6722759,
+   "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+  }
+ ]
+}
