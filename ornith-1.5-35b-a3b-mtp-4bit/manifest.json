@@ -1,0 +1,57 @@
+{
+ "format": 1,
+ "files": [
+  {
+   "path": "config.json",
+   "size": 3180,
+   "sha256": "7b38a336fa246a285ee23cc990351989bf2ee6c040506a2b793ee24e463f35a7"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 475130823,
+   "sha256": "1f609a4b15634cbec51d1a8e4bd1a75cfa5e4245be11fd105031e53a4cfcbf57",
+   "parts": [
+    {
+     "path": "model.safetensors.part000",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part001",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part002",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part003",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part004",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part005",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part006",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part007",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part008",
+     "size": 50331648
+    },
+    {
+     "path": "model.safetensors.part009",
+     "size": 22145991
+    }
+   ]
+  }
+ ]
+}
